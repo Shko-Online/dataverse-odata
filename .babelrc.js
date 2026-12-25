@@ -42,6 +42,7 @@ const withTests = {
       '@babel/preset-flow',
     ],
     plugins: [
+      ...(modules === false ? ['./scripts/importExtensions.js'] : []),
       [
         '@babel/plugin-proposal-decorators',
         {
