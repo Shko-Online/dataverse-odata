@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "description": "This package will help parse OData strings (only the Microsoft Dataverse subset). It can be used as a validator, or you can build some javascript library which consumes the output of this library.",
   "scripts": {
-    "build": "npm run lint && build-npm-package",
+    "build": "npm run lint && build-npm-package && node scripts/finishEsm.mjs",
     "lint": "eslint",
     "tsc": "tsc --project tsconfig.build.json",
     "test": "jest",
@@ -12,13 +12,13 @@
   },
   "exports": {
     ".": {
-      "require": "./lib/cjs/index.js",
+      "types": "./lib/ts3.9/index.d.ts",
       "import": "./lib/esm/index.js",
-      "types": "./lib/ts3.9/index.d.ts"
+      "require": "./lib/cjs/index.js"
     }
   },
   "main": "lib/cjs/index.js",
-  "module": "lib/esm/index.mjs",
+  "module": "lib/esm/index.js",
   "types": "lib/ts3.9/index.d.ts",
   "typesVersions": {
     "<3.8": {

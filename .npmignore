@@ -3,3 +3,4 @@ __type-tests__
 coverage/
 jest.config.ts
 setup-tests.ts
+scripts/
