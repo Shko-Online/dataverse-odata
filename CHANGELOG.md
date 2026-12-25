@@ -1,3 +1,10 @@
+## [0.2.2](https://github.com/Shko-Online/dataverse-odata/compare/v0.2.1...v0.2.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* load the package as native ES modules in Node ([925fa11](https://github.com/Shko-Online/dataverse-odata/commit/925fa11cd64c003bf9b778251949ff2bbc1bc85e))
+
 ## [0.2.1](https://github.com/Shko-Online/dataverse-odata/compare/v0.2.0...v0.2.1) (2026-05-13)
 
 
